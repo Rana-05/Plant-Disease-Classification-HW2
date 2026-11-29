@@ -1,0 +1,4 @@
+Model,Lab Insertion,Field Insertion,Lab Deletion,Field Deletion
+FasterNet,0.769,0.6117,0.3547,0.2542
+EfficientViT,0.6564,0.5808,0.6021,0.3436
+GhostNet,0.7234,0.6527,0.4208,0.2881
