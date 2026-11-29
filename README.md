@@ -107,38 +107,3 @@ The original notebooks and model checkpoints are preserved.
 The code was originally developed using separate Google Drive
 folders. Some notebook paths may require updating when
 running from the unified project directory.
-
-Copying files does not require retraining, but reproducing
-the complete pipeline in a new environment may require
-path adjustments and dependency installation.
-
-## Data Integrity
-
-The original C1, C2, and C3 Google Drive files were copied
-and verified using SHA-256.
-
-22,158 files matched their original sources during the
-initial verification.
-
-Additional C1 GitHub source files were preserved separately.
-
-See Verification/ for integrity reports.
-
-## Original GitHub Repositories
-
-C1:
-https://github.com/Jawaher-maa/Plant-Disease-Classification-HW2-6..git
-
-C2:
-https://github.com/joryabadgaish/Plant-Disease-Classification-C2-Model-Trainin
-
-## Notes for the Report Team
-
-- Use PlantDoc results for final field-image performance.
-- Do not confuse C2 validation accuracy with C3 test accuracy.
-- Report macro recall alongside accuracy, precision, and F1.
-- Use the Grad-CAM figures for qualitative explainability.
-- Use Insertion and Deletion AUC for quantitative
-  explanation faithfulness.
-- The full dataset, checkpoints, and detailed outputs
-  are preserved in their respective component folders.
